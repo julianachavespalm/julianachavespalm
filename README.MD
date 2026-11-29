@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Juliana Chaves Palm
@@ -106,14 +107,15 @@ flowchart LR
 <td width="33%" valign="top">
 
 ### afrobank-ledger
-Core bancário de liquidação financeira e conta-corrente com **Java 17, Spring Boot e Kafka**.
+Core bancário e livro-razão financeiro (Double-Entry) com **Java 21 LTS, Spring Boot 3 e Kafka**.
 
-- **Anti-Deadlock:** Locks pessimistas ordenados (`SELECT FOR UPDATE`).
-- **Transactional Outbox:** Mensageria assíncrona via Kafka com DLQ.
-- **Idempotência:** `X-Idempotency-Key` (RFC 7807) e `BigDecimal (HALF_EVEN)`.
-- **Qualidade:** 17 testes automatizados de domínio e contratos REST.
+- **Partidas Dobradas:** Balanço de soma zero e lançamentos imutáveis append-only.
+- **Anti-Deadlock:** Prevenção determinística ordenando locks por UUID (`SELECT FOR UPDATE`).
+- **Transactional Outbox:** Mensageria assíncrona com garantia at-least-once via Kafka e DLQ.
+- **Idempotência Distribuída:** Bloqueio atômico com Redis e respostas em cache (RFC 7807).
+- **Conformidade Arquitetural:** Arquitetura Hexagonal auditada via ArchUnit e JaCoCo.
 
-**Evidência:** Backend financeiro crítico, resiliência e concorrência distribuída.
+**Evidência:** Backend financeiro de alta precisão, resiliência e concorrência distribuída.
 
 [![Ver repositório](https://img.shields.io/badge/Repositório-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/julianachavespalm/afrobank-ledger)
 
