@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Juliana Chaves Palm
@@ -23,7 +22,7 @@ Não entrego apenas código. Entrego **soluções desenhadas, especificadas, imp
 |---|---|---|
 | **Desenho de soluções end-to-end** | Recebo demandas de stakeholders e conduzo arquitetura + especificação com **Spec-Driven Development (SDD)** | Ciclo completo: especificação → arquitetura → implementação → validação |
 | **Backend de alta escala** | **Java**, Spring Boot, microsserviços, **Kafka**, concorrência e paralelismo distribuído | Sistemas críticos do setor financeiro |
-| **Dados & IA aplicados** | **DuckDB/BigQuery**, Feature Stores, inferência estatística, ML e agentes de IA | Modelagem analítica preditiva e IA no ciclo de desenvolvimento |
+| **Dados & IA aplicados** | **DuckDB/BigQuery**, Feature Stores, inferência estatística, **Machine Learning (ML)** e agentes de IA | Modelagem analítica preditiva e IA no ciclo de desenvolvimento |
 | **Qualidade e estabilidade** | **TDD**, Clean Architecture, SOLID, observabilidade, war rooms | Serviços sustentáveis, testados e observáveis |
 
 ---
@@ -123,7 +122,7 @@ Core bancário e livro-razão financeiro (Double-Entry) com **Java 21 LTS, Sprin
 <td width="33%" valign="top">
 
 ### playbook-analytics
-Plataforma de inteligência analítica e modelagem preditiva com **Python, DuckDB e ML**.
+Plataforma de inteligência analítica e modelagem preditiva com **Python, DuckDB e Machine Learning**.
 
 - **Lakehouse Colunar:** DuckDB e Parquet otimizado com query de eventos SQL.
 - **Feature Store & Rigor:** Teste T de Student comprovando mando de quadra ($p < 0.05$).
